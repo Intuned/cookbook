@@ -20,7 +20,7 @@
     "@types/node": "^20.10.3",
     "playwright": "~1.61.1",
     "resend": "^6.6.0",
-    "zod": "^3.22.4"
+    "zod": "^4.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.7"

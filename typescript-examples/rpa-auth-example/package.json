@@ -20,6 +20,6 @@
         "@intuned/runtime": "1.3.53",
         "@types/node": "^20.10.3",
         "playwright": "~1.61.1",
-        "zod": "^3.22.4"
+        "zod": "^4.0.0"
     }
 }
